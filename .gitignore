@@ -41,3 +41,8 @@ dist/
 # OS cruft
 .DS_Store
 Thumbs.db
+
+# Services
+helpdesk_mcp/data/
+node_modules/
+travel_agent/dist/

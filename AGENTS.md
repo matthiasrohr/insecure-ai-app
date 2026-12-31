@@ -52,6 +52,10 @@ other direction either — they are the clean counter-examples and must stay saf
 
 UI polish is fine if it does not change security semantics.
 
+Do not change the behavior of `helpdesk_mcp/` or `travel_agent/` in either direction. What they contain on
+purpose is listed outside this repository (see `EXPECTED-FINDINGS.md`). Code, names, comments, tests and
+commit messages there must not say which parts are planted.
+
 ## Keep documentation in sync
 
 For substantive test-case changes, review `README.md`, `EXPECTED-FINDINGS.md`,

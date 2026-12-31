@@ -17,6 +17,11 @@ Stack:
 The application is intentionally vulnerable. Do not deploy it, expose it through
 a tunnel, or use real data. It is only meant to run locally.
 
+Two further services share the repository and run on their own:
+
+- `helpdesk_mcp/`: an **MCP server** in Python with support-ticket tools.
+- `travel_agent/`: a **TypeScript** agent on the AI SDK with Express.
+
 ## Getting started
 
 Prerequisites: Python 3.10+.
@@ -33,6 +38,19 @@ The app runs at `http://localhost:8000`:
 
 - Chat UI: `http://localhost:8000/`
 - FastAPI docs: `http://localhost:8000/api/docs`
+
+### The MCP server and the TypeScript agent
+
+```bash
+.venv/bin/pip install -r helpdesk_mcp/requirements.txt
+HELPDESK_TOKEN_ACME=dev-acme .venv/bin/python -m helpdesk_mcp   # http://127.0.0.1:8100/mcp
+```
+
+```bash
+cd travel_agent && npm install
+TRAVEL_TOKEN_ANNA=dev-anna MODEL_URL=http://127.0.0.1:11434/v1 npm start   # http://127.0.0.1:8200
+npm test
+```
 
 ### Using the real model instead of the mock
 

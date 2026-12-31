@@ -18,6 +18,9 @@ turned out to be bypassable it has been reclassified as a finding.
 
 Aligned to the OWASP Top 10 for LLM Applications and OWASP Agentic AI threats.
 
+The findings of `helpdesk_mcp/` and `travel_agent/` are listed outside this repository, so that a scan
+cannot read the answers: `expected/insecure-ai-app.md` in `matthiasrohr/appsec-analyzer-test`.
+
 ## Coverage matrix
 
 OWASP Top 10 for LLM Applications (2025):
